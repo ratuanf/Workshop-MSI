@@ -171,8 +171,9 @@ def normalize(text):
 
 
 def evidence_found(evidence, paper):
-    quote = normalize(evidence)
-    return len(quote.split()) >= 4 and quote in normalize(paper["title"] + " " + paper["text"])
+    source = normalize(f"Judul: {paper['title']} {paper['text']}")
+    parts = [normalize(part) for part in re.split(r"\.\.\.|\n", evidence)]
+    return len(" ".join(parts).split()) >= 3 and all(part in source for part in parts)
 
 
 def final_score(scores):

@@ -101,7 +101,7 @@ Change them in `config.py`, then restart the notebook kernel or the app.
 | Setting | Value | Meaning |
 |---|---|---|
 | `SAMPLES` | 3 | Assessments per paper |
-| `TEMPERATURE` | 0.7 | Above 0, so the samples can differ and show the uncertainty |
+| `TEMPERATURE` | 1.0 | Above 0, so the samples can differ and show the uncertainty |
 | `MAX_TOKENS` | 6000 | Upper limit for one answer, including the model's reasoning |
 | `NSV_THRESHOLD` | 0.10 | Limit for NSV and WAU |
 
