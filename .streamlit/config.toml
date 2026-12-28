@@ -1,0 +1,19 @@
+[theme]
+base = "light"
+primaryColor = "#0261a6"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#fafafa"
+textColor = "#0a0a0a"
+borderColor = "#e5e5e5"
+showWidgetBorder = true
+baseRadius = "0.75rem"
+font = "Geist:https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700;800&display=swap, sans-serif"
+
+[theme.sidebar]
+backgroundColor = "#ffffff"
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"

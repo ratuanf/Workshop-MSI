@@ -1,0 +1,18 @@
+[project]
+name = "week-12-paper-assessment"
+version = "0.1.0"
+description = "Week 12 workshop: AI-assisted paper assessment"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "chromadb",
+    "ipykernel",
+    "openai",
+    "pandas",
+    "pdfplumber",
+    "pydantic",
+    "python-docx",
+    "python-dotenv",
+    "sentence-transformers",
+    "streamlit",
+]
